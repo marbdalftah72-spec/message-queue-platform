@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "message-queue-platform"
+version = "1.0.0"
+description = "Dependency-free message broker in pure Python: queues, exchanges, retries, dead letters, metrics, HTTP API and CLI"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+mq = "message_queue.cli:main"
+
+[tool.setuptools]
+packages = ["message_queue"]
